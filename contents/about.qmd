@@ -7,7 +7,7 @@ subtitle: 'Instructors, organization, attribution, and licenses'
 
 **Laura Wagner**, PhD candidate in Art History at the University of Zurich, researches how open-source image- and video-generation models are adopted, personalized, and circulated in online communities, including how dataset and platform norms appear in outputs. She works in the SNSF-funded project _The Canon of Latent Spaces: How Large AI Models Encode Art and Culture_. [Profile](https://laurajul.github.io/).
 
-**Dr. Moritz Mähr** works in digital history/digital humanities at the University of Bern and in Research Analytics Services at ETH Zurich. His research connects digital source criticism, science and technology studies, open research infrastructures, and responsible data/AI practices. [Profile](https://moritzmaehr.ch/).
+**Dr. Moritz Mähr** works in digital history/digital humanities at the University of Bern. His research connects digital source criticism, science and technology studies, open research infrastructures, and responsible data/AI practices. [Profile](https://moritzmaehr.ch/).
 
 ## Organization
 
